@@ -2,7 +2,7 @@
 
 Write notes on top of lecture material, then fade the material away and test yourself.
 
-TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. It is free, needs no account, and your notes stay on your device unless you turn on backup.
+TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. It is free, needs no account, and your notes stay on your device unless you turn on sync or backup.
 
 ![TakeNote on a laptop, with notes written over a lecture slide, and on a tablet, with a notebook page on black paper](docs/cover.png)
 
@@ -43,6 +43,10 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 
 ![A Cornell notebook page on black paper with a hand-drawn TCP handshake](docs/dark.png)
 
+**Same notes on every device.** Sign in with the same Google account on your laptop and tablet.
+
+![The same slide with the same handwritten notes on a laptop and a tablet](docs/sync.png)
+
 **A folder for each class.** Notes are sorted by class, with the date and time filled in.
 
 ![The start screen with eight class folders and a list of the latest notes](docs/classes.png)
@@ -56,7 +60,8 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 - **Notebooks and side sheets.** Notebook pages fill the width of your screen. Double-tap below the last page to add another. Double-tap the right edge of a page for extra room beside it. Choose plain, lined, margin, grid, dots or Cornell paper, with your own spacing. The round orange button holds the options for a page or sheet, and the scroll bars go up, down and across.
 - **Add.** Pictures and videos from the gallery or camera, and voice notes. Rotate, crop, zoom and resize them.
 - **Edit.** Double-tap anything to move, resize or delete it, or circle several things with the lasso. On Windows, double-tapping empty space starts a text box.
-- **Back up.** Turn on automatic backup on the start screen. It copies every note to Google Drive, with a folder for each class. Each note becomes three files: the whole note, a PDF with your writing, and the original lecture. On Windows and Mac it uses the folder from Google Drive for desktop. On Android you sign in with Google, and TakeNote can only see the files it puts there.
+- **Sync.** Sign in with the same Google account on your tablet and your computer, and both show the same notes. Write, move or delete a note on one and the other follows. If you changed a note on both while offline, both versions are kept. Your notes go into a "TakeNote Sync" folder in your own Google Drive, sorted by class, with a PDF of each note and the original lecture beside it. TakeNote can only see the files it puts there. If you'd rather not sync, it can copy your notes to a folder instead.
+- **Recently deleted.** Deleted notes can be restored for 30 days on the device they were deleted from.
 - **Share.** Send the whole note to a friend who has TakeNote, or share it as a PDF. Opening a friend's note never replaces yours without asking.
 - **Ask AI.** Snip part of a page and type a question. On Android both go straight into the ChatGPT or Claude app. On a computer you paste them.
 - **Export.** Notes only, or notes on the material, as PDF or PowerPoint.
@@ -87,7 +92,7 @@ Open an [issue](https://github.com/Rakshan-kaveri/takenote-app/issues) and say w
 
 ## Privacy
 
-Your notes stay on your device unless you share them or turn on backup. Read the [privacy page](PRIVACY.md).
+Your notes stay on your device unless you share them or turn on sync or backup. Read the [privacy page](PRIVACY.md).
 
 ---
 
