@@ -1,10 +1,12 @@
 # TakeNote
 
-Write notes on top of lecture material, then fade the material away and test yourself.
+**Write on your tablet. Read on any device.**
+
+Write notes on top of lecture material, open the same notes on Windows, Mac, Linux and Android, then fade the material away and test yourself.
 
 TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. It is free, needs no account, and your notes stay on your device unless you turn on sync or backup.
 
-![TakeNote on a laptop, with notes written over a lecture slide, and on a tablet, with a notebook page on black paper](docs/cover.png)
+![The same slide with the same handwritten notes on a laptop and a tablet](docs/sync.png)
 
 ## Download
 
@@ -20,6 +22,18 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 - **Windows:** More info, then Run anyway.
 - **Mac:** open it once, then System Settings, Privacy & Security, Open Anyway.
 - **Android:** allow installs from the browser you downloaded it with.
+
+## Read your notes anywhere
+
+Turn on sync with your Google account, and every note is on all your devices.
+
+| Where you are | How you read your notes |
+|---|---|
+| **Windows, Mac, Linux, Android** | In TakeNote, with everything you wrote, drew and added. You can carry on writing too. |
+| **iPhone, iPad, or a computer without TakeNote** | As a PDF with your writing on it, in Google Drive's app or any browser. |
+| **No internet** | In TakeNote. Recent notes download by themselves, and older ones stay on the device once you've opened them there. Changes sync when you're back online. |
+
+Every device shows the same pages, handwriting, colours, pictures and class folders. If you don't want sync, save a note as a `.takenote` file and open it in TakeNote on any other device.
 
 ## See it
 
@@ -39,13 +53,11 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 
 ![The highlighter colour picker open beside a slide with green, yellow and pink highlights](docs/colours.png)
 
+![TakeNote on a laptop with a lecture slide, and on a tablet with a notebook page](docs/cover.png)
+
 **Notebooks and dark mode.** Start from blank paper that fills the width of your screen, here in Cornell layout.
 
 ![A Cornell notebook page on black paper with a hand-drawn TCP handshake](docs/dark.png)
-
-**Same notes on every device.** Sign in with the same Google account on your laptop and tablet.
-
-![The same slide with the same handwritten notes on a laptop and a tablet](docs/sync.png)
 
 **A folder for each class.** Notes are sorted by class, with the date and time filled in.
 
