@@ -9,8 +9,8 @@ TakeNote is made by Rakshan Kumar. It has no TakeNote account, no ads and no tra
 Your notes stay on your device. They leave it only when you do one of the things below.
 
 - **You export, save or share a file.** It goes where you choose to put it.
-- **You use Ask AI.** TakeNote copies the part you snipped and opens ChatGPT or Claude. Nothing is sent until you paste it there yourself, and then that service's own privacy terms apply.
-- **You turn on automatic backup.** Your notes are copied to the place you choose.
+- **You use Ask AI.** On Android, TakeNote hands the part you snipped and your question to the ChatGPT or Claude app you pick. On a computer it copies them and opens the website, and you paste them yourself. After that, the service's own privacy terms apply.
+- **You turn on automatic backup.** Your notes and the lecture files under them are copied to the place you choose.
 - **Your device backs up its apps.** If Android's own backup is on, it may include TakeNote's data in your Google account.
 
 ## Google Drive backup on Android

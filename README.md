@@ -45,11 +45,12 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 - **Write.** Pen with stylus pressure, marker, highlighter, eraser and typed text. Hold still at the end of a line, box or circle to make it a clean one.
 - **Palm rejection.** While the stylus is in use, touches are ignored everywhere, and the app goes full screen so the clock and taskbar stay out of the way.
 - **Class folders.** Pick a class and the date and time fill in. Notes are kept in a folder for each class.
-- **Notebooks and side sheets.** Double-tap the right edge of a page for extra room beside it. Choose plain, lined, margin, grid, dots or Cornell paper, with your own spacing.
+- **Notebooks and side sheets.** Double-tap the right edge of a page for extra room beside it. Choose plain, lined, margin, grid, dots or Cornell paper, with your own spacing. The round orange button holds the options for a page or sheet, and the scroll bars go up, down and across.
 - **Add.** Pictures and videos from the gallery or camera, and voice notes. Rotate, crop, zoom and resize them.
 - **Edit.** Double-tap anything to move, resize or delete it, or circle several things with the lasso. On Windows, double-tapping empty space starts a text box.
-- **Back up.** Turn on automatic backup on the start screen. It copies every note to Google Drive, with a folder for each class. On Windows and Mac it uses the folder from Google Drive for desktop. On Android you sign in with Google, and TakeNote can only see the files it puts there.
-- **Ask AI.** Snip part of a page, type a question, and paste both into ChatGPT or Claude.
+- **Back up.** Turn on automatic backup on the start screen. It copies every note to Google Drive, with a folder for each class. Each note becomes three files: the whole note, a PDF with your writing, and the original lecture. On Windows and Mac it uses the folder from Google Drive for desktop. On Android you sign in with Google, and TakeNote can only see the files it puts there.
+- **Share.** Send the whole note to a friend who has TakeNote, or share it as a PDF. Opening a friend's note never replaces yours without asking.
+- **Ask AI.** Snip part of a page and type a question. On Android both go straight into the ChatGPT or Claude app. On a computer you paste them.
 - **Export.** Notes only, or notes on the material, as PDF or PowerPoint.
 - **Dark mode.** Follows your device, or switch it yourself.
 
