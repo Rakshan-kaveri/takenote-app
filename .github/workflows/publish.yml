@@ -1,0 +1,19 @@
+name: Attach downloads
+# Pushing installers to this branch puts them on the release named in VERSION.
+on:
+  push:
+    branches: [files]
+permissions:
+  contents: write
+jobs:
+  attach:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - run: |
+          v=$(cat VERSION)
+          gh release view "$v" >/dev/null 2>&1 || gh release create "$v" --target main --title "TakeNote ${v#v}" --notes "Made by Rakshan Kumar"
+          gh release upload "$v" TakeNote_* --clobber
+          gh release view "$v" --json assets --jq '.assets[]|"\(.name) \(.size) \(.digest)"'
+        env:
+          GH_TOKEN: ${{ github.token }}
