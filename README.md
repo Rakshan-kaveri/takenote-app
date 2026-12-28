@@ -1,10 +1,12 @@
 # TakeNote
 
-**Write on your tablet. Read on any device.**
+Write notes on top of lecture material, then fade the material away and test yourself.
 
-Write notes on top of lecture material, open the same notes on Windows, Mac, Linux and Android, then fade the material away and test yourself.
+- **Write on anything:** PDF, PowerPoint and Word files, or a blank notebook.
+- **Test yourself:** fade the page out until only your notes are left.
+- **Read on any device:** the same notes on Windows, Mac, Linux and Android.
 
-TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. It is free, needs no account, and your notes stay on your device unless you turn on sync or backup.
+It is free, needs no account, and your notes stay on your device unless you turn on sync or backup.
 
 ![The same slide with the same handwritten notes on a laptop and a tablet](docs/sync.png)
 
@@ -22,18 +24,6 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 - **Windows:** More info, then Run anyway.
 - **Mac:** open it once, then System Settings, Privacy & Security, Open Anyway.
 - **Android:** allow installs from the browser you downloaded it with.
-
-## Read your notes anywhere
-
-Turn on sync with your Google account, and every note is on all your devices.
-
-| Where you are | How you read your notes |
-|---|---|
-| **Windows, Mac, Linux, Android** | In TakeNote, with everything you wrote, drew and added. You can carry on writing too. |
-| **iPhone, iPad, or a computer without TakeNote** | As a PDF with your writing on it, in Google Drive's app or any browser. |
-| **No internet** | In TakeNote. Recent notes download by themselves, and older ones stay on the device once you've opened them there. Changes sync when you're back online. |
-
-Every device shows the same pages, handwriting, colours, pictures and class folders. If you don't want sync, save a note as a `.takenote` file and open it in TakeNote on any other device.
 
 ## See it
 
@@ -62,6 +52,18 @@ Every device shows the same pages, handwriting, colours, pictures and class fold
 **A folder for each class.** Notes are sorted by class, with the date and time filled in.
 
 ![The start screen with eight class folders and a list of the latest notes](docs/classes.png)
+
+## Read your notes anywhere
+
+Turn on sync with your Google account, and every note is on all your devices.
+
+| Where you are | How you read your notes |
+|---|---|
+| **Windows, Mac, Linux, Android** | In TakeNote, with everything you wrote, drew and added. You can carry on writing too. |
+| **iPhone, iPad, or a computer without TakeNote** | As a PDF with your writing on it, in Google Drive's app or any browser. |
+| **No internet** | In TakeNote. Recent notes download by themselves, and older ones stay on the device once you've opened them there. Changes sync when you're back online. |
+
+Every device shows the same pages, handwriting, colours, pictures and class folders. If you don't want sync, save a note as a `.takenote` file and open it in TakeNote on any other device.
 
 ## What it does
 
