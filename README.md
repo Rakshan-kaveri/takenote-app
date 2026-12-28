@@ -53,6 +53,10 @@ On desktop, PowerPoint and Word files look closest to the original if [LibreOffi
 
 Open an [issue](https://github.com/Rakshan-kaveri/takenote-app/issues) and say which device you use.
 
+## Privacy
+
+Your notes stay on your device unless you share them or turn on backup. Read the [privacy page](PRIVACY.md).
+
 ---
 
 Made by [Rakshan Kumar](https://github.com/Rakshan-kaveri)
