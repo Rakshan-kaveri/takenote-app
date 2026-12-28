@@ -4,7 +4,7 @@ Write notes on top of lecture material, then fade the material away and test you
 
 - **Write on anything:** PDF, PowerPoint and Word files, or a blank notebook.
 - **Test yourself:** fade the page out until only your notes are left.
-- **Read on any device:** the same notes on Windows, Mac, Linux and Android.
+- **Read on any device using Google Drive:** the same notes on Windows, Mac, Linux and Android, synced through your own Drive.
 
 It is free, needs no account, and your notes stay on your device unless you turn on sync or backup.
 
@@ -55,7 +55,7 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 
 ## Read your notes anywhere
 
-Turn on sync with your Google account, and every note is on all your devices.
+TakeNote uses your own Google Drive to keep your notes the same everywhere. Sign in with the same Google account on each device, and your notes are there.
 
 | Where you are | How you read your notes |
 |---|---|
