@@ -4,7 +4,7 @@ Write notes on top of lecture material, then fade the material away and test you
 
 TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. It is free, needs no account, and your notes stay on your device unless you turn on backup.
 
-![A lecture slide with handwritten notes, a circled answer and highlighted text](docs/notes.png)
+![TakeNote on a laptop, with notes written over a lecture slide, and on a tablet, with a notebook page on black paper](docs/cover.png)
 
 ## Download
 
@@ -23,6 +23,10 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 
 ## See it
 
+**Write on the slide.** Circle the answer, highlight the line that matters, and work it out beside it.
+
+![A lecture slide with handwritten notes, a circled answer and highlighted text](docs/notes.png)
+
 **Same page, material faded.** Pull the shade down and only your notes are left, so you can test yourself.
 
 ![The same slide faded almost to white, with the handwritten notes still at full strength](docs/faded.png)
@@ -31,7 +35,11 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 
 ![A binary search tree slide with a lined side sheet of handwritten notes next to it](docs/side-sheet.png)
 
-**Notebooks and dark mode.** Start from blank paper, here in Cornell layout.
+**Your own colours.** Bright highlighter colours, and a picker to make and keep your own.
+
+![The highlighter colour picker open beside a slide with green, yellow and pink highlights](docs/colours.png)
+
+**Notebooks and dark mode.** Start from blank paper that fills the width of your screen, here in Cornell layout.
 
 ![A Cornell notebook page on black paper with a hand-drawn TCP handshake](docs/dark.png)
 
@@ -42,10 +50,10 @@ The apps don't have a paid signing certificate, so your device warns you the fir
 ## What it does
 
 - **Shade.** Pull the blind down to fade the page out, on white or black paper. Hold the eye button (or Q) to look underneath.
-- **Write.** Pen with stylus pressure, marker, highlighter, eraser and typed text. Hold still at the end of a line, box or circle to make it a clean one.
+- **Write.** Pen with stylus pressure, marker, highlighter, eraser and typed text. Choose your own colours, with bright ones for the highlighter. Hold still at the end of a line, box or circle to make it a clean one.
 - **Palm rejection.** While the stylus is in use, touches are ignored everywhere, and the app goes full screen so the clock and taskbar stay out of the way.
 - **Class folders.** Pick a class and the date and time fill in. Notes are kept in a folder for each class.
-- **Notebooks and side sheets.** Double-tap the right edge of a page for extra room beside it. Choose plain, lined, margin, grid, dots or Cornell paper, with your own spacing. The round orange button holds the options for a page or sheet, and the scroll bars go up, down and across.
+- **Notebooks and side sheets.** Notebook pages fill the width of your screen. Double-tap below the last page to add another. Double-tap the right edge of a page for extra room beside it. Choose plain, lined, margin, grid, dots or Cornell paper, with your own spacing. The round orange button holds the options for a page or sheet, and the scroll bars go up, down and across.
 - **Add.** Pictures and videos from the gallery or camera, and voice notes. Rotate, crop, zoom and resize them.
 - **Edit.** Double-tap anything to move, resize or delete it, or circle several things with the lasso. On Windows, double-tapping empty space starts a text box.
 - **Back up.** Turn on automatic backup on the start screen. It copies every note to Google Drive, with a folder for each class. Each note becomes three files: the whole note, a PDF with your writing, and the original lecture. On Windows and Mac it uses the folder from Google Drive for desktop. On Android you sign in with Google, and TakeNote can only see the files it puts there.
