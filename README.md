@@ -12,7 +12,7 @@ TakeNote opens PDF, PowerPoint and Word files, or starts from a blank notebook. 
 |---|---|
 | **Windows** 10 or 11 | [TakeNote_windows.exe](https://github.com/Rakshan-kaveri/takenote-app/releases/latest/download/TakeNote_windows.exe) |
 | **Mac** (Apple chip or Intel) | [TakeNote_mac.dmg](https://github.com/Rakshan-kaveri/takenote-app/releases/latest/download/TakeNote_mac.dmg) |
-| **Android** 8 or later | Coming soon |
+| **Android** 8 or later | [TakeNote_android.apk](https://github.com/Rakshan-kaveri/takenote-app/releases/latest/download/TakeNote_android.apk) |
 | **Linux** | [TakeNote_linux.deb](https://github.com/Rakshan-kaveri/takenote-app/releases/latest/download/TakeNote_linux.deb) or [TakeNote_linux.AppImage](https://github.com/Rakshan-kaveri/takenote-app/releases/latest/download/TakeNote_linux.AppImage) |
 
 The apps don't have a paid signing certificate, so your device warns you the first time you open them:
